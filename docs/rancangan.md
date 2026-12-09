@@ -1,9 +1,9 @@
-#Rancangan Sistem Wifi Time Analyzer
+#Rancangan Sistem Wifi Time Analyzer#
 
-##FlowChart
+##FlowChart##
 ![Flowchart Wifi Time Analyzer](image/Flow%20Chart.png)
 
-##Rancangan Struct
+##Rancangan Struct##
 
 #define Max_Data 100
 
@@ -13,18 +13,18 @@ typedef struct{
     int kekuatan sinyal;
 } wifi_data;
 
-##Daftar Fungsi
-###tambah_data()
+##Daftar Fungsi##
+###tambah_data()###
 Digunakan untuk memasukkan data wifi yang baru.
-###tampilkan_data()
+###tampilkan_data()###
 Digunakan untuk menampilkan keseluruhan data yang telah dimasukkan.
-###cari_waktu()
+###cari_waktu()###
 Digunakan unruk mencari data berdasarkan kategori waktu. Menggunakan Linear Search.
-###urutkan_sinyal()
+###urutkan_sinyal()###
 Digunakan untuk mengurutkan sinyal dari yang terkuat ke yang terlemah. Menggunakan Selection Sort.
-###rekomendasi_lokasi()
+###rekomendasi_lokasi()###
 Digunakan untuk menentukan lokasi yang memiliki sinyal terkuat berdasarkan waktu.
-###tampilkan_menu()
+###tampilkan_menu()###
 Digunakan untuk menampilkan menu utama.
 
-##Kode Non-Final
+##Kode Non-Final##
